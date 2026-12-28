@@ -1,68 +1,28 @@
-# **Hello! Chimunda Ayodele Solomon**
+# Hi there, I'm Ayodele 👋
 
-Data Analyst| Communications
+**Data Analyst · Lagos, Nigeria**
 
-## **Mission** 🎯
-Empower individuals and organisations through data-driven solutions, lifelong learning, and purposeful action. I strive to create a meaningful impact by building systems that uplift communities and inspire future leaders. Through resilience, kindness, and innovation, I aim to live a fulfilled life and leave a legacy of growth, opportunity, and excellence.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ayodele-chimunda/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge)](mailto:chimundadele@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge)](https://deleisofficial.github.io/)
 
-## **About Me** 👩‍💻
-I’m a data-driven educator, researcher, and analyst passionate about using insights to drive impact, growth, and innovation. With a diverse academic background in STEM and hands-on experience in teaching, research, and analytics, I thrive at the intersection of knowledge, purpose, and problem-solving.
+I'm a researcher, educator and analyst. My work has covered public health surveys, dashboard creation, structural analysis, STEM education and performance evaluation.
 
-Over the years, I’ve contributed to projects that span mathematical modelling, structural analysis, STEM education, and performance evaluation. Each one deepens my commitment to building systems that uplift communities and create opportunities for others. Whether I’m mentoring students, exploring new data tools, or developing strategies, my goal is always the same: to inspire, empower, and leave a lasting legacy of excellence.
+## 🤝 How I can help
 
-Driven by resilience, curiosity, and a desire to be a better version of myself, I continue to grow, share, and lead with purpose.
+- **Data analysis:** cleaning, analysis, visualisation and reporting
+- **Dashboards:** interactive reports that make findings easy to act on
+- **Training and mentoring:** Excel, Power BI and SQL
+- **Academic research:** literature reviews, project management and dissertation support
 
-## **Skills** 🛠️
-**Data Analytics & Visualization:**
+## 🌱 What drives me
 
-* Power BI
-* Excel (Pivot Tables, Power Query, Charts, Power Pivot)
-* SQL (Microsoft SQL Server, Mysql)
-* Python (for Data Analysis)
+I want to use data to support better decisions in education, research and business, and to help underrepresented communities through mentorship and training.
 
-  
-## **Web & Productivity Tools:**
-* Microsoft Office Suite
-* Canva
-* Google Workspace
+## 📂 Projects
 
-## **Soft Skills:**
-* Communication & Public Speaking
-* Teaching & Mentorship
-* Leadership & Team Collaboration
-* Problem-Solving & Decision-making
-* Critical Thinking
-* Adaptability & Resilience
-* Project Management
-* Time Management
-* Cultural Competency
-* Attention to Detail
-* Empathy & Emotional Intelligence
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge)](https://deleisofficial.github.io/)
 
-  
-## **Data Analytics Projects** 📚
-* [SQL Projects](https://github.com/deleisofficial/sql_files): In this repository, you will find projects completed in PostgreSQL, SQL Server, and MySQL.
-* [Power BI Projects](https://github.com/deleisofficial/bi_with_dele): This repository hosts all projects completed in Power BI.
-* [Excel Projects](https://github.com/deleisofficial/dateswithdele): In this repository, you will find all projects completed in Microsoft Excel.
+---
 
-  
-## **Professional Goals** 🎯
-* Using data analytics to solve real-world problems and supporting strategic decision-making in education, research, and business.
-* Empowering underrepresented communities through mentorship, training programs, and inclusive data-driven solutions.
-* Building impactful tech solutions that bridge the gap between data, education, and social impact across global communities.
-* Leveraging my technical skills, leadership, and teamwork to facilitate decision-making for impactful solutions.
-
-  
-## **My Services** ✅
-* **Data Analysis:** Offers data analytics services such as data entry, data cleaning, analysis, visualisation, and reporting to turn complex data into actionable insights.
-* **Dashboard Development:** Use data to design interactive dashboards to communicate insights.
-* **Training and Mentoring:** Training in Excel, Power BI, and SQL. Dedicated to helping others through mentoring, providing educational resources, guidance, and support.
-* **Academic Research:** Provide research and development to help you with your literature review, manage your project, or complete your dissertation.
-
-  
-## **Connect with Me** 📫
-🔗 [LinkedIn](https://www.linkedin.com/in/ayodele-chimunda/) <br />
-📧 [Email](chimundadele@gmail.com) <br />
-🔍 [Twitter](https://x.com/Deleisofficial) <br />
-
-I'm looking forward to collaborating on projects that are related to my area of interest while also exploring others. Together we can do great things. Let's connect! 🌍
+💬 Open to data analyst roles and collaborations. Let's connect!
